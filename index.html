@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Piece of You ♡</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #3b1027;
+  color: #fff0f5;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 550px;
+  margin: 35px auto;
+}
+
+.card {
+  background: #fce4ec;
+  color: #74133f;
+  padding: 28px 22px;
+  border-radius: 22px;
+  box-shadow: 0 8px 25px #16061180;
+  text-align: center;
+}
+
+.small {
+  color: #b33b70;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+  color: #94144f;
+}
+
+h2 {
+  color: #94144f;
+  margin-bottom: 15px;
+}
+
+p {
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.heart {
+  color: #c2185b;
+  font-size: 25px;
+  margin: 12px;
+}
+
+button {
+  background: #a81754;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 12px;
+  font-family: inherit;
+}
+
+button:hover {
+  background: #d63384;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border: 1px solid #e6a2bd;
+  background: #fff8fb;
+  color: #651333;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 85px;
+}
+
+.question {
+  text-align: left;
+  margin: 18px 0;
+}
+
+label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.note {
+  font-size: 12px;
+  color: #a64a70;
+}
+
+.hidden {
+  display: none;
+}
+
+.result {
+  text-align: left;
+  background: #fff5f8;
+  padding: 18px;
+  border-radius: 14px;
+  margin: 20px 0;
+  overflow-wrap: anywhere;
+}
+
+.result p {
+  margin: 10px 0;
+}
+
+.spotify {
+  margin-top: 25px;
+  background: #fff0f5;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.spotify iframe {
+  width: 100%;
+  height: 352px;
+  border: 0;
+  border-radius: 12px;
+}
+
+a {
+  color: #a81754;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  color: #f4b6ce;
+  font-size: 12px;
+  margin: 25px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- WELCOME PAGE -->
+<section class="card" id="welcome">
+
+  <div class="heart">♡</div>
+  <div class="small">SAKURA REI'S SPACE!</div>
+
+  <h1>A Little Piece of You</h1>
+
+  <p>
+   everyone has their own little things that make them special. this is a place to share who you are, the things you love, your favorite music, and the memories you keep.
+  </p>
+
+  <p>this page is all about you!</p>
+
+  <div class="heart">୨୧</div>
+
+  <button onclick="startForm()">
+    let's get started ♡
+  </button>
+
+</section>
+
+
+<!-- QUESTIONNAIRE -->
+<section class="card hidden" id="questionnaire">
+
+  <div class="small">GET TO KNOW YOU</div>
+
+  <h2>Tell me about yourself ♡</h2>
+
+  <p class="note">
+    Answer these little questions. I want to know you!
+  </p>
+
+  <form id="myForm">
+
+    <div class="question">
+      <label>1. What should we call you, and how would you describe your personality?</label>
+      <input id="name" placeholder="Your name and personality..." required>
+    </div>
+    
+    <div class="question">
+  <label>2. When is your birthday? ♡</label>
+  <input id="birthday" placeholder="mm/dd/yy"
+  required>
+</div>
+
+    <div class="question">
+      <label>3. What are the things that make you genuinely happy?</label>
+      <textarea id="happy" placeholder="Tell me about the little things..." required></textarea>
+    </div>
+
+    <div class="question">
+      <label>4. What are your favorite hobbies or things to do during your free time?</label>
+      <textarea id="hobbies" placeholder="Your hobbies and interests..." required></textarea>
+    </div>
+
+    <div class="question">
+      <label>5. What is your favorite food, color, or place?</label>
+      <textarea id="favorites" placeholder="Share your favorites..." required></textarea>
+    </div>
+
+    <div class="question">
+      <label>6. What is one unforgettable memory that you will always treasure?</label>
+      <textarea id="memory" placeholder="A memory worth keeping..." required></textarea>
+    </div>
+
+    <div class="question">
+      <label>7. If you could tell your future self one thing, what would it be?</label>
+      <textarea id="future" placeholder="A little message to your future self..." required></textarea>
+    </div>
+
+    <div class="heart">♡ ♡ ♡</div>
+
+    <h2>Your favorite song</h2>
+
+    <p class="note">
+      Every song has a story. What's yours?
+    </p>
+
+    <div class="question">
+      <label>Song title</label>
+      <input id="song" placeholder="Enter your favorite song..." required>
+    </div>
+
+    <div class="question">
+      <label>Artist</label>
+      <input id="artist" placeholder="Who's the artist?" required>
+    </div>
+
+    <button type="submit">
+      submit my answers ♡
+    </button>
+
+  </form>
+
+</section>
+
+
+<!-- RESULT PAGE -->
+<section class="card hidden" id="result">
+
+  <div class="heart">୨୧</div>
+
+  <div class="small">YOUR LITTLE CORNER</div>
+
+  <h1 id="greeting">Thank you!</h1>
+
+  <p>
+    Thank you for sharing a little piece of yourself.
+    Every detail makes your story special.
+  </p>
+
+  <div class="result" id="answers"></div>
+
+  <div class="spotify">
+
+    <h2>Your song ♡</h2>
+
+    <p id="songDisplay"></p>
+
+    <a id="songLink" href="#" target="_blank" rel="noopener">
+      Find your song on Spotify ↗
+    </a>
+
+    <hr style="border:0; border-top:1px solid #e6a2bd; margin:22px 0;">
+
+    <h2>Sakura Rei ♡</h2>
+
+    <p class="note">
+      A little playlist for you. Enjoy listening!
+    </p>
+
+    <iframe
+      src="https://open.spotify.com/embed/playlist/14SOPm5gsPtQLCaBNkpKu7?utm_source=generator"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+
+  </div>
+
+  <div class="heart">♡</div>
+
+  <p>Keep being you. Your story matters.</p>
+
+  <button onclick="location.reload()">
+    start again ♡
+  </button>
+
+</section>
+
+<footer>
+  made with solace!♡
+</footer>
+
+</div>
+
+
+<script>
+
+function startForm() {
+  document.getElementById("welcome").classList.add("hidden");
+  document.getElementById("questionnaire").classList.remove("hidden");
+}
+
+document.getElementById("myForm").addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const happy = document.getElementById("happy").value;
+  const hobbies = document.getElementById("hobbies").value;
+  const favorites = document.getElementById("favorites").value;
+  const memory = document.getElementById("memory").value;
+  const future = document.getElementById("future").value;
+  const song = document.getElementById("song").value;
+  const artist = document.getElementById("artist").value;
+
+  document.getElementById("greeting").textContent =
+    "Hello, " + name.split(" ")[0] + "! ♡";
+
+  document.getElementById("answers").innerHTML = `
+    <p><b>About you:</b> ${escapeHTML(name)}</p>
+    <p><b>Things that make you happy:</b> ${escapeHTML(happy)}</p>
+    <p><b>Hobbies:</b> ${escapeHTML(hobbies)}</p>
+    <p><b>Favorites:</b> ${escapeHTML(favorites)}</p>
+    <p><b>Unforgettable memory:</b> ${escapeHTML(memory)}</p>
+    <p><b>Message to your future self:</b> ${escapeHTML(future)}</p>
+  `;
+
+  document.getElementById("songDisplay").textContent =
+    song + " — " + artist;
+
+  const search = encodeURIComponent(song + " " + artist);
+
+  document.getElementById("songLink").href =
+    "https://open.spotify.com/search/" + search;
+
+  document.getElementById("questionnaire").classList.add("hidden");
+  document.getElementById("result").classList.remove("hidden");
+
+  window.scrollTo(0, 0);
+
+});
+
+function escapeHTML(text) {
+  return text.replace(/[&<>"']/g, function(char) {
+    return {
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#039;"
+    }[char];
+  });
+}
+
+</script>
+
+</body>
+</html>
